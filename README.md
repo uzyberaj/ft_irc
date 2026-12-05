@@ -105,6 +105,7 @@ Once the server runs, a client error never stops it. The server answers with an 
 ```
 ft_irc/
 ├── subject.md                project subject
+├── evaluation_sheet.md       evaluation sheet
 └── ft_irc/
     ├── README.md             README required by the subject
     ├── Makefile              builds ./ircserv
@@ -529,6 +530,7 @@ Une fois le serveur lancé, une erreur d'un client ne l'arrête jamais. Le serve
 ```
 ft_irc/
 ├── subject.md                sujet du projet
+├── evaluation_sheet.md       fiche d'évaluation
 └── ft_irc/
     ├── README.md             README demandé par le sujet
     ├── Makefile              compile ./ircserv
